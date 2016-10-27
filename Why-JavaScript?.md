@@ -7,11 +7,15 @@
 The examples often use ES2015 (A recent version of JavaScript) to make the examples more concise. `=>` is a terse way to define an anonymous function.
 
 ```js
-const add1 = a => a + 1;
+const add1 = a => a + 1
 
 // is equivalent to
 
 function add1(a) {
-  return a + 1;
+  return a + 1
 }
 ```
+
+## Where's the semi-colons?
+They're unnecessary! We're actually running [Standard Linter](https://github.com/feross/standard) which prevents any possible pitfalls with semi-colons so it's perfectly safe.
+<https://www.youtube.com/watch?v=gsfbh17Ax9I>
