@@ -10,7 +10,7 @@
 * [Static Land](https://github.com/rpominov/static-land) - Specification for common algebraic types in JavaScript based on Fantasy Land.
 * [Universal utils](https://github.com/matthiasak/universal-utils) - Small functional problem-solving, event, state-management, and caching utilities.
 
-### Strems
+### Streams
 * [Streams handbook](https://github.com/substack/stream-handbook)
 * [highland.js](http://highlandjs.org/)
 
