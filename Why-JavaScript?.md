@@ -16,7 +16,7 @@ function add1(a) {
 }
 ```
 
-## Where's the semi-colons?
+## Where are the semi-colons?
 They're unnecessary! We're actually running [Standard Linter](https://github.com/feross/standard) which prevents any possible pitfalls with semi-colons so it's perfectly safe.
 
 [Are Semicolons Necessary in JavaScript?](https://www.youtube.com/watch?v=gsfbh17Ax9I)
