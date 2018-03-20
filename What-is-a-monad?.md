@@ -1,5 +1,5 @@
-Want to contribute a monad definition? Edit this page!
-Want to read a bunch of ~ill conceived~ ~additional~ ~better~ different definitions of monad? Read this page!
+Want to contribute a monad definition? Edit this page!  
+Want to read a bunch of ~ill conceived~ ~additional~ ~better~ different definitions of monad? Read this page!  
 
 Rules: Don't fix bad definitions you didn't author. Separate attempts with `---`
 
