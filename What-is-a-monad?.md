@@ -1,4 +1,4 @@
-Want to contribute a monad definition? Edit this page!  
+Want to contribute another monad definition or metaphor? Edit this page!  
 Want to read a bunch of ~ill conceived~ ~additional~ ~better~ different definitions of monad? Read this page!  
 
 Rules:
