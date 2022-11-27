@@ -1,0 +1,1 @@
+I read through this page with (a lot) of commentary and recorded it. Maybe someone will find it helpful: https://www.youtube.com/watch?v=w27Tntu3Xgk
